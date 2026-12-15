@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rudik Rompich — Founder of Cinco · Systems & Operations</title>
-  <meta name="description" content="Rudik Rompich — founder of Cinco (cincois.com). I redesign how high-growth companies run: the systems and automations that scale output without scaling headcount.">
+  <title>Rudik Rompich — Founder of Cinco &amp; Mathematician</title>
+  <meta name="description" content="I founded Cinco to build systems and automations for growing companies. As a mathematician, I study combinatorics and formalize proofs in Lean 4.">
   <meta name="author" content="Rudik Rompich">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://rudiks.com/">
@@ -16,8 +16,8 @@
   <meta name="theme-color" content="#0a0c12">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Rudik Rompich — Founder of Cinco · Systems & Operations">
-  <meta property="og:description" content="Founder of Cinco. I redesign how your company runs — systems, operations, and automation for high-growth teams. AI where it earns its place.">
+  <meta property="og:title" content="Rudik Rompich — Founder of Cinco &amp; Mathematician">
+  <meta property="og:description" content="I founded Cinco to build systems and automations for growing companies. As a mathematician, I study combinatorics and formalize proofs in Lean 4.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://rudiks.com/">
   <meta property="og:site_name" content="Rudik Rompich">
@@ -29,8 +29,8 @@
 
   <!-- Twitter / X cards -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Rudik Rompich — Founder of Cinco · Systems & Operations">
-  <meta name="twitter:description" content="Founder of Cinco. I redesign how your company runs — systems, operations, and automation for high-growth teams.">
+  <meta name="twitter:title" content="Rudik Rompich — Founder of Cinco &amp; Mathematician">
+  <meta name="twitter:description" content="I founded Cinco to build systems and automations for growing companies. As a mathematician, I study combinatorics and formalize proofs in Lean 4.">
   <meta name="twitter:image" content="https://rudiks.com/rudiks_photo-1400.jpg">
   <meta name="twitter:image:alt" content="Rudik Rompich">
 
@@ -47,15 +47,19 @@
         "url": "https://rudiks.com/",
         "image": "https://rudiks.com/rudiks_photo-1400.jpg",
         "jobTitle": "Founder",
+        "hasOccupation": { "@type": "Occupation", "name": "Mathematician" },
         "worksFor": {
           "@type": "Organization",
           "@id": "https://cincois.com/#organization",
           "name": "Cinco",
           "url": "https://cincois.com"
         },
-        "description": "Founder of Cinco. Redesigns how high-growth companies run — building the systems and automations that scale output without scaling headcount.",
-        "knowsAbout": ["Systems design", "Business operations", "Workflow automation", "AI automation", "Process optimization"],
+        "description": "Founder of Cinco and mathematician working in combinatorics and formal verification.",
+        "knowsAbout": ["Systems design", "Business operations", "Workflow automation", "AI automation", "Process optimization", "Combinatorics", "Formal verification", "Lean 4"],
         "sameAs": [
+          "https://research.rudiks.com/",
+          "https://orcid.org/0009-0000-0506-5493",
+          "https://github.com/RudiksChess",
           "https://www.linkedin.com/in/therudiks/",
           "https://x.com/xrudik",
           "https://www.upwork.com/freelancers/~017cffbe03216e94c3"
@@ -66,7 +70,7 @@
         "@id": "https://rudiks.com/#website",
         "url": "https://rudiks.com/",
         "name": "Rudik Rompich",
-        "description": "Personal site of Rudik Rompich, founder of Cinco — systems & operations.",
+        "description": "Systems, operations and mathematical research by Rudik Rompich.",
         "inLanguage": "en",
         "publisher": { "@id": "https://rudiks.com/#person" }
       }
@@ -746,6 +750,32 @@
     }
     .pitch.flow a:hover { color: var(--accent); }
 
+    .research {
+      margin-bottom: 1.8rem;
+      padding-block: 1.1rem;
+      border-block: 1px solid var(--line);
+      animation: rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.36s backwards;
+    }
+    .research h2 { font: 400 1.38rem/1.25 var(--display); }
+    .research a { color: var(--ink); text-underline-offset: 3px; }
+    .research a:hover { color: var(--accent); }
+    .research a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .research-home {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+    }
+    .research-home svg { flex: none; color: var(--accent); }
+    .research-home span { margin-left: auto; color: var(--accent); }
+    .research p {
+      margin-top: 0.55rem;
+      color: var(--ink-dim);
+      font-size: 0.94rem;
+      line-height: 1.6;
+    }
+    .research p a { display: inline-block; text-decoration-color: var(--accent); }
+
     @keyframes rise {
       from { opacity: 0; transform: translateY(14px); }
       to   { opacity: 1; transform: translateY(0); }
@@ -898,7 +928,7 @@
 
     <section class="content">
       <div class="inner">
-        <span class="eyebrow">Founder &middot; Systems &amp; Operations</span>
+        <span class="eyebrow">Founder &middot; Mathematician</span>
 
         <h1 class="headline">hey, <em>I'm Rudik.</em></h1>
         <p class="subname">I redesign how your company runs.</p>
@@ -920,6 +950,24 @@
             See the work
           </a>
         </div>
+
+        <section class="research" aria-labelledby="research-title">
+          <h2 id="research-title">
+            <a class="research-home" href="https://research.rudiks.com/">
+              <svg aria-hidden="true" width="29" height="29" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2.5">
+                <ellipse id="orbit" cx="30" cy="30" rx="28" ry="10"/>
+                <use href="#orbit" transform="rotate(45 30 30)"/>
+                <use href="#orbit" transform="rotate(90 30 30)"/>
+                <use href="#orbit" transform="rotate(135 30 30)"/>
+                <circle cx="30" cy="30" r="4" fill="currentColor" stroke="none"/>
+              </svg>
+              Mathematical research <span aria-hidden="true">↗</span>
+            </a>
+          </h2>
+          <p>I study combinatorics and formalize proofs in Lean 4. I’ve contributed
+            <a href="https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+is%3Amerged+author%3ARudiksChess">35 merged pull requests</a>
+            to the <a href="https://github.com/RudiksChess/riemann-hypothesis">Riemann hypothesis project</a>.</p>
+        </section>
 
         <div class="building">
           <span class="building-head">Currently building</span>
