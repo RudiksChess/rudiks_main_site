@@ -756,18 +756,41 @@
       border-block: 1px solid var(--line);
       animation: rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.36s backwards;
     }
-    .research h2 { font: 400 1.38rem/1.25 var(--display); }
-    .research a { color: var(--ink); text-underline-offset: 3px; }
-    .research a:hover { color: var(--accent); }
-    .research a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-    .research-home {
+    .research h2 {
       display: flex;
       align-items: center;
       gap: 0.65rem;
+      font: 400 1.38rem/1.25 var(--display);
+    }
+    .research h2 svg { flex: none; color: var(--accent); }
+    .research a { color: var(--ink); text-underline-offset: 3px; }
+    .research a:hover { color: var(--accent); }
+    .research a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .research-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1.4rem;
+      margin-top: 1rem;
+    }
+    .research-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      min-height: 44px;
+      font-size: 0.9rem;
+    }
+    .research .research-home {
+      padding: 0.55rem 1rem;
+      border: 1px solid var(--accent);
+      border-radius: var(--radius-sm);
+      background: rgb(217 143 82 / 12%);
+      color: var(--accent);
+      font-weight: 600;
       text-decoration: none;
     }
-    .research-home svg { flex: none; color: var(--accent); }
-    .research-home span { margin-left: auto; color: var(--accent); }
+    .research .research-home:hover { background: var(--accent); color: var(--accent-ink); }
+    .research-home span { font-size: 1.1rem; }
+    .research-links svg { color: var(--accent); }
     .research p {
       margin-top: 0.55rem;
       color: var(--ink-dim);
@@ -953,20 +976,30 @@
 
         <section class="research" aria-labelledby="research-title">
           <h2 id="research-title">
-            <a class="research-home" href="https://research.rudiks.com/">
-              <svg aria-hidden="true" width="29" height="29" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2.5">
-                <ellipse id="orbit" cx="30" cy="30" rx="28" ry="10"/>
-                <use href="#orbit" transform="rotate(45 30 30)"/>
-                <use href="#orbit" transform="rotate(90 30 30)"/>
-                <use href="#orbit" transform="rotate(135 30 30)"/>
-                <circle cx="30" cy="30" r="4" fill="currentColor" stroke="none"/>
-              </svg>
-              Mathematical research <span aria-hidden="true">↗</span>
-            </a>
+            <svg aria-hidden="true" width="29" height="29" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2.5">
+              <ellipse id="orbit" cx="30" cy="30" rx="28" ry="10"/>
+              <use href="#orbit" transform="rotate(45 30 30)"/>
+              <use href="#orbit" transform="rotate(90 30 30)"/>
+              <use href="#orbit" transform="rotate(135 30 30)"/>
+              <circle cx="30" cy="30" r="4" fill="currentColor" stroke="none"/>
+            </svg>
+            Mathematical research
           </h2>
           <p>I study combinatorics and formalize proofs in Lean 4. I’ve contributed
             <a href="https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+is%3Amerged+author%3ARudiksChess">35 merged pull requests</a>
-            to the <a href="https://github.com/RudiksChess/riemann-hypothesis">Riemann hypothesis project</a>.</p>
+            to the Riemann hypothesis project.</p>
+          <div class="research-links">
+            <a class="research-home" href="https://research.rudiks.com/">
+              research.rudiks.com <span aria-hidden="true">↗</span>
+            </a>
+            <a href="https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof">
+              <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M5 21h14a2 2 0 0 0 2-2V3H7v16a2 2 0 0 1-4 0V8h4"/>
+                <path d="M11 7h6m-6 4h6m-6 4h3"/>
+              </svg>
+              <span>Project coverage in <cite>Science</cite></span>
+            </a>
+          </div>
         </section>
 
         <div class="building">
